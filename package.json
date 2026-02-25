@@ -1,0 +1,11 @@
+{
+  "name": "projectwebsitedata",
+  "version": "1.0.0",
+  "description": "tool for getting csv/xml/json data from a website",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
